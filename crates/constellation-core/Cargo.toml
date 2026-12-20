@@ -2,7 +2,7 @@
 name = "constellation-core"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "Constellation 질의 계층 — DuckDB 분석 산출물을 읽어 화면이 쓰는 JSON 구조로 바꾼다"
 
 [dependencies]

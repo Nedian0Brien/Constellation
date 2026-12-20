@@ -240,3 +240,7 @@ node ~/.claude/skills/js-motion-video/tool/render.mjs video/motion/video.html vi
 - [데이터 소스](docs/DATA-SOURCES.md)
 
 기존 RAG/IR 코퍼스는 10,604편이다. 수집어 충돌에 따른 다른 분야 논문이 포함되어 있으며, 과거 실험 수치와 한계는 각 결과 문서에서 확인한다.
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다.

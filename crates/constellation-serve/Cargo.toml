@@ -2,7 +2,7 @@
 name = "constellation-serve"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "개발용 HTTP 서버 — 브라우저·Playwright가 /api/*로 질의 계층을 부른다"
 
 [dependencies]

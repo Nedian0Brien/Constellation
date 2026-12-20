@@ -2,7 +2,7 @@
 name = "constellation-app"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 description = "Constellation 데스크톱 앱 — 논문 초록으로 연구 지형을 지도로 그린다"
 
 [lib]
